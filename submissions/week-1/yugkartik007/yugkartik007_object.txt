@@ -1,0 +1,69 @@
+=========================================================
+ PRODUCTIFY — WEEK 1 SUBMISSION
+ "Objectively Speaking: The Product Hunt"
+ ==========================================================
+
+Submitted by : yugkartik007 (Yug Singh)
+GitHub username : yugkartik007
+
+---------------------------------------------------------
+👤 WHO IS BEHIND THE PIXELS?
+---------------------------------------------------------
+
+Hello! I'm Yug Singh, a first-year Computer Science & Engineering student at
+MNNIT, Allahabad. I come from an engineering background, so I think in
+systems, logic and clean structure — but Productify is my chance to add the
+creative side to that.
+
+I'm new to design, so I don't bring years of portfolio experience. What I do
+bring is curiosity, an eye for clean engineering, and a strong habit of
+observing small problems in everyday life and wondering how a product could
+solve them better. I want to use Productify to learn branding, identity and
+UI/UX from scratch and turn that into something real.
+
+Design styles I enjoy exploring:
+- Minimalism — clean lines, quiet colour palettes, lots of breathing space.
+- Bold modern branding — strong typography and a single confident idea.
+- Experimental visuals — surprising shapes and unexpected textures.
+
+Designers & brands I love:
+- Paul Rand (Pentagram) — for turning abstract ideas into timeless logos.
+- Apple — for obsessive attention to detail and honest, simple storytelling.
+- Bang & Olufsen — for blending industrial design with premium craft.
+
+---------------------------------------------------------
+🔍 MY EVERYDAY OBJECT: SUNGLASSES
+---------------------------------------------------------
+
+1. THE WHAT — My Object
+I've picked sunglasses. They look ordinary, but they're a perfect Productify
+subject: a small wearable product that mixes function (eye protection) with
+fashion and identity.
+
+2. THE WHY — Its Purpose
+Sunglasses protect the eyes from UV radiation, reduce glare and prevent eye
+strain — especially outdoors in strong sun. Beyond health, they also signal
+style and personality. The problem: most everyday pairs are single-use,
+mass-produced, break easily, offer weak UV protection, and the frames often
+feel uncomfortable after an hour.
+
+3. THE WHO — Its Audience
+- Urban commuters and outdoor students who spend long hours in the sun.
+- People who care about both style and practicality, not just fashion.
+- Anyone tired of cheap frames that snap after one season.
+
+4. THE WOW — Its Potential USP
+My version could stand out in one or more of these ways:
+- Modular & repairable: replaceable temples, nose pads and even lenses, so a
+  broken pair is fixed, not thrown away.
+- Smart UV feedback: a tiny indicator that tells you when you've hit your
+  daily UV limit.
+- Sustainable frames made from recycled ocean plastic, with a take-back
+  program for old frames.
+- Personalised fit: 3D-scan sizing for glasses that actually sit right.
+The biggest differentiator would be making sunglasses a long-life,
+repairable, personal accessory instead of a throwaway trend item.
+
+---------------------------------------------------------
+One object. Five weeks. A whole product experience. 🚀
+=========================================================
